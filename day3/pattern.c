@@ -1,9 +1,12 @@
+//5 rows star triangle
 #include<stdio.h>
 int main()
 {
-	for(int i=0;i<5;i++)
+	//outer loop
+	for(int i=0;i<5;i++)//rows
 	{
-		for(int j=0;j<=i;j++)
+		//inner loop
+		for(int j=0;j<=i;j++)//columns
 		{
 			printf("*");
 		}

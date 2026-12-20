@@ -2,7 +2,7 @@
 #include<stdio.h>
 int main()
 {
-	int sum=0;
+	int sum=0;//initialize sum with 0
 	for(int i=1;i<=100;i++)
 	{
 		sum+=i;
