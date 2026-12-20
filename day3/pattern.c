@@ -1,4 +1,3 @@
-//5 rows star triangle
 //5 row star pattern
 #include<stdio.h>
 int main()
