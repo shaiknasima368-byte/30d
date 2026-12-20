@@ -1,4 +1,4 @@
-//Sum the number from 1 to 100.
+//Sum the number from 1 to 100
 #include<stdio.h>
 int main()
 {

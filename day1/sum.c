@@ -1,4 +1,4 @@
-//Q1.write a c program to take two numbers as input from the user and print their sum.
+//write a c program to take two numbers as input from the user and print their sum
 #include<stdio.h>
 int main()
 {

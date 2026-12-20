@@ -1,4 +1,4 @@
-//Q2.write a program to take onr number as input and check whether it is Even or Odd using if-else.
+//write a program to take onr number as input and check whether it is Even or Odd using if-else
 #include<stdio.h>
 int main()
 {
